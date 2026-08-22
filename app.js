@@ -32,4 +32,9 @@ let customer = {
 
 
 
-localStorage.setItem("customer", JSON.stringify(customer));
+localStorage.setItem("customer", customer);
+
+
+console.log(localStorage.getItem("customer"));
+
+
