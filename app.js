@@ -19,5 +19,17 @@ console.log("Hello, World!");
 // console.log(cusName);
 
 
+// localStorage.clear();
 
 
+let customer = {
+    name: "John Doe",
+    age: 30,
+    city: "New York",
+    country: "USA",
+    email: "john.doe@example.com"
+}
+
+
+
+localStorage.setItem("customer", JSON.stringify(customer));
