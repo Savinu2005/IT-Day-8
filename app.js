@@ -31,10 +31,17 @@ let customer = {
 }
 
 
+let stringCustomer = JSON.stringify(customer);
 
-localStorage.setItem("customer", customer);
+localStorage.setItem("customer", stringCustomer);
+
+let reCustomer = localStorage.getItem("customer");
+
+let jsonCustomer = JSON.parse(reCustomer);
+
+console.log(jsonCustomer);
 
 
-console.log(localStorage.getItem("customer"));
+// console.log(localStorage.getItem("customer"));
 
 
