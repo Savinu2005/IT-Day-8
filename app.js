@@ -46,12 +46,12 @@ console.log("Hello, World!");
 
 //---------------------------------------------------
 
+const customerList = [];
 
-
-const customerList = JSON.parse(localStorage.getItem("customerList"));
+// const customerList = JSON.parse(localStorage.getItem("customerList"));
 
 function btnAddCustomerOnAction() {
-     let customerList = JSON.parse(localStorage.getItem("customerList"));
+    //  let customerList = JSON.parse(localStorage.getItem("customerList"));
     let customer = {
         id: document.getElementById("txtCustomerId").value,
         name: document.getElementById("txtCustomerName").value,
@@ -65,7 +65,7 @@ function btnAddCustomerOnAction() {
     localStorage.setItem("customerList", JSON.stringify(customerList));
     btnLoadTableOnAction();
 
-    alert("add customer")
+    // alert("add customer")
 }
 
 function btnSearchByIdOnAction() {
