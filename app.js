@@ -180,4 +180,7 @@ function btnSearchOnAction() {
             </div>
     `
 
-    });
+    })
+     console.log("Log 03");
+
+}
