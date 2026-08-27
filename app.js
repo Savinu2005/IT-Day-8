@@ -196,4 +196,58 @@ navigator.geolocation.getCurrentPosition((position) => {
 });
 
 
+setTimeout(() => {
+    console.log("Negitinawa...");
+    setTimeout(() => {
+       console.log("Munasodanawa...");
+        setTimeout(() => {
+           console.log("badu list hadanawa");
+            setTimeout(() => {
+                console.log("edumak dagannawa...");
+                setTimeout(() => {
+                    console.log("Kadeta yanawa...");
+                    setTimeout(() => {
+                        console.log("Yaluwath ekka kathakaranawa.. ");
+                        setTimeout(() => {
+                            console.log("kadeta awa....");
+
+                            setTimeout(() => {
+                                console.log("polime innawa....");
+
+                                setTimeout(() => {
+                                    console.log("bill karanawaaa..");
+
+                                    setTimeout(() => {
+                                        console.log("gedara enawaaa...");
+
+                                        setTimeout(() => {
+                                            console.log("ammata badu tika denawa");
+
+                                            setTimeout(() => {
+                                                console.log("END....");
+                                            }, 2000);
+                                            
+                                        }, 5000);
+                                        
+                                    }, 10000);
+                                    
+                                }, 5000);
+                                
+                            }, 9000);
+                            
+                        }, 5000);
+                        
+                    }, 6000);
+                    
+                }, 50000);
+                
+            }, 7500);
+        }, 8000);
+    }, 10000);
+}, 5000);
+
+
+// console.log();
+
+
 
